@@ -1,6 +1,5 @@
 ### About
-automata-math is an upgraded version of linmath.h, which is compatible with the ANSI-C standard and C++.<br/>
-It might not be fast, but it's small and maintainable than linmath.h. It can also be used as an alternative for GLM.
+automata-math is an upgraded version of linmath.h, which is compatible with the ANSI-C standard and C++. It might not be fast, but it's small and maintainable than linmath.h. It can also be used as an alternative for GLM.
 
 ### Changes
 Since the original linmath.h was written against the C99 standard, it isn't compatible with ANSI-C.<br/>
